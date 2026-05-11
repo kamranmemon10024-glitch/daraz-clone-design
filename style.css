@@ -1,0 +1,155 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+
+.topbar {
+  background: #f85606;
+  color: white;
+  font-size: 12px;
+  padding: 5px 20px;
+}
+
+.top-links {
+  display: grid;
+  grid-auto-flow: column;
+  justify-content: end;
+  gap: 20px;
+}
+
+
+.navbar {
+  background: #f85606;
+  display: grid;
+  grid-template-columns: 150px 1fr 100px;
+  align-items: center;
+  padding: 10px 20px;
+  gap: 15px;
+}
+
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+  color: white;
+}
+
+
+.search-box {
+  display: grid;
+  grid-template-columns: 1fr 50px;
+  background: white;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.search-box input {
+  border: none;
+  padding: 10px;
+  outline: none;
+}
+
+.search-box button {
+  border: none;
+  background: #ffe1d2;
+  cursor: pointer;
+}
+.nav-icons {
+  display: grid;
+  justify-content: end;
+  color: white;
+  font-size: 20px;
+}
+
+.banner {
+  position: relative;
+}
+
+.banner img {
+  width: 100%;
+  height: 700px;
+  object-fit: cover;
+}
+
+.banner h1 {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  color: white;
+}
+
+
+.tabs {
+  display: grid;
+  grid-auto-flow: column;
+  gap: 20px;
+  padding: 10px;
+  border-bottom: 2px solid #ddd;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+}
+
+.box {
+  width: 220px;
+  background: white;
+  border-radius: 10px;
+  text-align: center;
+  padding: 15px;
+  border: 2px solid black;
+
+}
+.box:hover{
+  box-shadow: 4px 4px 10px black;
+}
+
+.box img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.box h3 {
+  margin: 10px 0;
+}
+
+.price {
+  color: red;
+  font-weight: bold;
+}
+.Rs{
+  color: #f85606;
+}
+.text{
+  color:  lightslategrey;
+}
+.active{
+  color: #f85606;
+}
+.banner {
+  animation: banner 3s ease infinite;
+}
+
+@keyframes banner {
+  0% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+@media screen and (max-width: 300px) {
+.top-links {
+  font-size: 12px;
+  padding: 0.3em 0.5rem;
+}
+.logo {
+  font-size: 16px;
+}
+}
